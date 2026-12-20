@@ -1,5 +1,5 @@
 summary: Cross-platform make
 webpage: https://www.cmake.org/
 version: 3.31.12
-bin-url: https://github.com/leleliu008/ppkg-package-manually-build/releases/download/cmake-3.31.12-netbsd-9.2-amd64.release.tar.xz/cmake-3.31.12-netbsd-9.2-amd64.release.tar.xz
-bin-sha: 8e9ec9baa081efdae8b435b5af2b0ef36581f810146683ddf3722a1864d3e22d
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.2-amd64/releases/download/2026.12.20/cmake-3.31.12-netbsd-9.2-amd64.release.tar.xz
+bin-sha: f0c9c88a51ede3c1136d22791f582d8bbb9e1b604a72516c11f895393e134966
