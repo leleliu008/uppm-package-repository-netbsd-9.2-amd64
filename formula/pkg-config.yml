@@ -1,5 +1,5 @@
 summary: A command-line tool to help you insert the correct compiler options when compiling objects and/or linking libraries
 webpage: https://freedesktop.org/wiki/Software/pkg-config
 version: 0.29.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.2-amd64/releases/download/2026.12.20/pkg-config-0.29.2-netbsd-9.2-amd64.release.tar.xz
-bin-sha: 0671bbd32aec84fce8516e99d64d8d8e62ea526af83454e5426637a2c98b2b5b
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.2-amd64/releases/download/2026.12.26/pkg-config-0.29.2-netbsd-9.2-amd64.release.tar.xz
+bin-sha: 856eba87bf725f2c5393d61295651fd5def63968432fd97f17dd4f69f5f3b4dd

@@ -1,5 +1,5 @@
 summary: Macro processing language
 webpage: https://www.gnu.org/software/m4
 version: 1.4.21
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.2-amd64/releases/download/2026.12.20/gm4-1.4.21-netbsd-9.2-amd64.release.tar.xz
-bin-sha: 13ad9b9591b0980966431afd5d0dfa94c2aebcbd2fef41a61e7488c1bf8ce7d5
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.2-amd64/releases/download/2026.12.26/gm4-1.4.21-netbsd-9.2-amd64.release.tar.xz
+bin-sha: bd95d79bcd5bc5124b18334057663bc60d7e52c687e05c61a3daac3ea90840e5

@@ -1,5 +1,5 @@
 summary: Yet another assembler, a complete reimplementation of NASM
 webpage: https://github.com/yasm/yasm
-version: 2026.12.19
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.2-amd64/releases/download/2026.12.20/yasm-2026.12.19-netbsd-9.2-amd64.release.tar.xz
-bin-sha: e9a55e6bc4876596ea07ad1c8becb81b7125b0ba451096dff5c2fa7779a0ef8a
+version: 2026.12.26
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.2-amd64/releases/download/2026.12.26/yasm-2026.12.26-netbsd-9.2-amd64.release.tar.xz
+bin-sha: 2061384ea5c4b04cdcee484ac50707876c8970444d458d9eb90aa125e44ededb

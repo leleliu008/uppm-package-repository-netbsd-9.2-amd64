@@ -1,5 +1,5 @@
 summary: flock(1) locks files
 webpage: https://github.com/discoteq/flock
 version: 0.4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.2-amd64/releases/download/2026.12.20/flock-0.4.0-netbsd-9.2-amd64.release.tar.xz
-bin-sha: d53b76615253bb2fe60c14159483a4843a915f49370bff3bd503d77c601a4cdb
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.2-amd64/releases/download/2026.12.26/flock-0.4.0-netbsd-9.2-amd64.release.tar.xz
+bin-sha: 699879e24ffd45f6320b2533452e0f6345b584a4482b3939b6d0d71d57edb71b

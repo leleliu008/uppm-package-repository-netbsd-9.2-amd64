@@ -1,5 +1,5 @@
 summary: A free, general-purpose data compression with a high compression ratio
 webpage: https://tukaani.org/xz
 version: 5.8.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.2-amd64/releases/download/2026.12.20/xz-5.8.3-netbsd-9.2-amd64.release.tar.xz
-bin-sha: f269800a72d45e5fc759e33967883a0de129bdea53ab29775592bad50f20d6ca
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.2-amd64/releases/download/2026.12.26/xz-5.8.3-netbsd-9.2-amd64.release.tar.xz
+bin-sha: fd1d90878c4979206b4396462a75961a0cc6c0e8f02e0d4487e9df3c33e8673f

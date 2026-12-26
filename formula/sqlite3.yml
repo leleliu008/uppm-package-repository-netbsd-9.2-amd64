@@ -1,5 +1,5 @@
 summary: A command-line tool for interacting with SQLite databases
 webpage: https://sqlite.org/
 version: 3.51.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.2-amd64/releases/download/2026.12.20/sqlite3-3.51.2-netbsd-9.2-amd64.release.tar.xz
-bin-sha: 989ace077c399aa74bfca1a592cdd529d432a4e01394eea409ae9a94d687e9fe
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.2-amd64/releases/download/2026.12.26/sqlite3-3.51.2-netbsd-9.2-amd64.release.tar.xz
+bin-sha: c1b9168cc93b1e8f663169b3b1c35663567e444813ffa3817d39918497355391
